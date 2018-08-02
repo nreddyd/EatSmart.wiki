@@ -1,9 +1,9 @@
-Welcome to the EatSmart wiki!
-
-25 minutes presentation
+**25 minutes presentation**
 Questions to answer
 1. what problem your app is trying to solve?
+* creating a weekly meal plan
 2. How does your app solve this problem?
+* allows users to search for foods and assign selected foods to different days/courses
 3. walkthrough of app: unauthenticated user vs. authenticated user
 * walkthrough of webpage
 * walkthrough of code (HTML and JS)
@@ -20,3 +20,4 @@ authenticated user walkthrough:
 Challenges?
 
 Future directions?
+- integrate the weekly meal plan with google Calendar
