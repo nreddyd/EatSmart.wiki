@@ -7,6 +7,7 @@
 3. walkthrough of app: unauthenticated user vs. authenticated user
 * walkthrough of webpage
 * walkthrough of code (HTML and JS)
+* each person walks through a part of the code that they implemented and a challenge they faced while implementing a given feature.
 
 ## **unauthenticated user walkthrough:**
 1) explain the layout of the homepage: very brief description of each buttons in navbar (**Parth**)
