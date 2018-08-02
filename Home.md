@@ -20,4 +20,5 @@
 ## **Challenges?**
 
 ## Future directions?
+- integrate user login preferences in API call to Yummly
 - integrate the weekly meal plan with google Calendar
