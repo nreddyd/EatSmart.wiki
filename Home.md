@@ -23,3 +23,11 @@
 ## Future directions?
 - integrate user login preferences in API call to Yummly
 - integrate the weekly meal plan with google Calendar
+
+Randomize recipes for spontaneity
+Admin page
+Testimonials
+Write your own recipes
+Rate your recipes
+Chat feature for users who choose to make their profile public
+Live chat for help
