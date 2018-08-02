@@ -1,5 +1,5 @@
 **25 minutes presentation**
-Questions to answer
+# **Questions to answer**
 1. what problem your app is trying to solve?
 * creating a weekly meal plan
 2. How does your app solve this problem?
@@ -8,16 +8,16 @@ Questions to answer
 * walkthrough of webpage
 * walkthrough of code (HTML and JS)
 
-unauthenticated user walkthrough:
+## **unauthenticated user walkthrough:**
 1) explain the layout of the homepage: very brief description of each buttons in navbar (**Parth**)
 2) demonstrate a search (type: something in search bar (e.g. pizza)), select one recipe, explain recipe description, explain fav, get recipe and add to meal plan (dont click the button though) (**Ale**)
 3) demonstrate the add to calendar feature and add to different days (**Neeraja**)
 
-authenticated user walkthrough:
+## **authenticated user walkthrough:**
 1) **Ruby** explain the registration process
 2) **Amrit** to explain the favourite feature
 
-Challenges?
+## **Challenges?**
 
-Future directions?
+## Future directions?
 - integrate the weekly meal plan with google Calendar
