@@ -11,6 +11,8 @@
 
 ## **unauthenticated user walkthrough:**
 1) explain the layout of the homepage: very brief description of each buttons in navbar (**Parth**)
+http://theabroadservices.ca/wp-content/uploads/2018/08/EatSmart.pdf
+
 2) demonstrate a search (type: something in search bar (e.g. pizza)), select one recipe, explain recipe description, explain fav, get recipe and add to meal plan (dont click the button though) (**Ale**)
 3) demonstrate the add to calendar feature and add to different days (**Neeraja**)
 
